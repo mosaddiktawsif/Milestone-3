@@ -11,3 +11,9 @@ while (num < 5) {
   console.log("looping", num);
   num = num + 1;
 }
+
+let num = 50;
+while (num <= 100) {
+  console.log(num);
+  num++;
+}
