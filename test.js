@@ -26,5 +26,9 @@ var inputNumber = 119;
 var output = inputNumber % 5; // output will be 9
 console.log("Output: " + output);
 
-var a = isNan(2 - 10);
-console.log(a); // Output: false
+//var a = isNan(2 - 10);
+//console.log(a); // Output: false
+
+var string = "tawsif ekta chodna";
+
+console.log(string);
